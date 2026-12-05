@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "AI Song Checker — 22kHz Tab Audio Forensics",
+  "short_name": "AI Song Checker",
+  "version": "1.0.0",
+  "description": "Capture 8 seconds of clean tab audio from Spotify Web, YouTube, TikTok, Suno, or Udio and open live 22 kHz FFT AI music forensics on aisongchecker.me.",
+  "permissions": ["tabCapture", "activeTab", "offscreen", "storage"],
+  "host_permissions": ["https://aisongchecker.me/*"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "AI Song Checker — Capture 8s Tab Audio",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://aisongchecker.me/*"],
+      "js": ["bridge.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
