@@ -1,0 +1,217 @@
+{
+  "engineVersion": "1.1.0",
+  "generatedAt": "2026-12-05",
+  "methodology": "Deterministic synthetic acoustic & metadata stress-test suite (zero external dependencies)",
+  "liveBenchmarkPage": "https://aisongchecker.me/benchmark/2026-ai-music-detector-benchmark",
+  "passed": 8,
+  "total": 8,
+  "results": [
+    {
+      "id": "01",
+      "fixture": "01-acoustic-quiet-guitar.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 7,
+      "verdict": "Likely Human-Made",
+      "suspectedGenerator": null,
+      "dawTags": [
+        "FL Studio",
+        "Adobe Audition"
+      ],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 9,
+        "spectralHaze4to12kHz": 0,
+        "dynamicRigidity": 5,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 13.6,
+        "lraDb": 17.7,
+        "highFreqRatio": 1,
+        "combIndex": 0,
+        "stereoCorrelation": 1,
+        "hfStereoCorrelation": 0.96,
+        "highFreqAvailable": true,
+        "isMono": true
+      }
+    },
+    {
+      "id": "02",
+      "fixture": "02-suno-vocoder-shimmer.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 76,
+      "verdict": "Likely AI-Generated",
+      "suspectedGenerator": null,
+      "dawTags": [],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 88,
+        "spectralHaze4to12kHz": 65,
+        "dynamicRigidity": 100,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 3.3,
+        "lraDb": 0,
+        "highFreqRatio": 1.124,
+        "combIndex": 100,
+        "stereoCorrelation": 0.99,
+        "hfStereoCorrelation": 0.47,
+        "highFreqAvailable": true,
+        "isMono": false
+      }
+    },
+    {
+      "id": "03",
+      "fixture": "03-suno-tagged-export.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 91,
+      "verdict": "Likely AI-Generated",
+      "suspectedGenerator": "Suno AI",
+      "dawTags": [],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 9,
+        "spectralHaze4to12kHz": 0,
+        "dynamicRigidity": 11,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 12.8,
+        "lraDb": 15.9,
+        "highFreqRatio": 0.999,
+        "combIndex": 0,
+        "stereoCorrelation": 1,
+        "hfStereoCorrelation": 0.96,
+        "highFreqAvailable": true,
+        "isMono": true
+      }
+    },
+    {
+      "id": "04",
+      "fixture": "04-hybrid-live-plus-ai-chorus.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 54,
+      "verdict": "Hybrid / AI-Assisted",
+      "suspectedGenerator": null,
+      "dawTags": [],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 88,
+        "spectralHaze4to12kHz": 15,
+        "dynamicRigidity": 51,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 6,
+        "lraDb": 13.7,
+        "highFreqRatio": 1.133,
+        "combIndex": 100,
+        "stereoCorrelation": 0.99,
+        "hfStereoCorrelation": 0.46,
+        "highFreqAvailable": true,
+        "isMono": false
+      }
+    },
+    {
+      "id": "05",
+      "fixture": "05-human-edm-mp3-cutoff.wav",
+      "formatMode": "MP3",
+      "pass": true,
+      "aiProbability": 24,
+      "verdict": "Likely Human-Made",
+      "suspectedGenerator": null,
+      "dawTags": [
+        "Ableton Live"
+      ],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 2,
+        "spectralHaze4to12kHz": 0,
+        "dynamicRigidity": 54,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 7.7,
+        "lraDb": 6.4,
+        "highFreqRatio": 0.385,
+        "combIndex": 0,
+        "stereoCorrelation": 1,
+        "hfStereoCorrelation": 1,
+        "highFreqAvailable": true,
+        "isMono": false
+      }
+    },
+    {
+      "id": "06",
+      "fixture": "06-mono-vocal-22khz-mic.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 28,
+      "verdict": "Likely Human-Made",
+      "suspectedGenerator": null,
+      "dawTags": [
+        "PreSonus Studio One"
+      ],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 22,
+        "spectralHaze4to12kHz": 0,
+        "dynamicRigidity": 61,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 7,
+        "lraDb": 6.5,
+        "highFreqRatio": 0,
+        "combIndex": 0,
+        "stereoCorrelation": 1,
+        "hfStereoCorrelation": 1,
+        "highFreqAvailable": false,
+        "isMono": true
+      }
+    },
+    {
+      "id": "07",
+      "fixture": "07-c2pa-jumbf-manifest.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 86,
+      "verdict": "Likely AI-Generated",
+      "suspectedGenerator": "Suno AI",
+      "dawTags": [],
+      "hasC2pa": true,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 18,
+        "spectralHaze4to12kHz": 18,
+        "dynamicRigidity": 18,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 12,
+        "lraDb": 0,
+        "highFreqRatio": 0,
+        "combIndex": 0,
+        "stereoCorrelation": 1,
+        "hfStereoCorrelation": 1,
+        "highFreqAvailable": true,
+        "isMono": true
+      }
+    },
+    {
+      "id": "08",
+      "fixture": "08-sub-1s-silence.wav",
+      "formatMode": "WAV",
+      "pass": true,
+      "aiProbability": 15,
+      "verdict": "Insufficient Audio Signal",
+      "suspectedGenerator": null,
+      "dawTags": [],
+      "hasC2pa": false,
+      "metrics": {
+        "vocoderArtifacts14to22kHz": 18,
+        "spectralHaze4to12kHz": 18,
+        "dynamicRigidity": 18,
+        "stereoPhaseAnomaly": 18,
+        "crestFactorDb": 12,
+        "lraDb": 0,
+        "highFreqRatio": 0,
+        "combIndex": 0,
+        "stereoCorrelation": 1,
+        "hfStereoCorrelation": 1,
+        "highFreqAvailable": true,
+        "isMono": true
+      }
+    }
+  ]
+}
