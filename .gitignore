@@ -1,0 +1,8 @@
+samples/
+.env
+.env.*
+.credentials/
+.DS_Store
+__pycache__/
+.venv/
+*.pyc
