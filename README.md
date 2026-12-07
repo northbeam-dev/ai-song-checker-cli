@@ -1,10 +1,11 @@
-# AI Song Checker CLI & Audio Forensics Toolkit (v1.1)
+# AI Song Checker CLI & Audio Forensics Toolkit (v1.2)
 
 [![Live Console](https://img.shields.io/badge/Live_Console-aisongchecker.me-FF4D2A?style=flat-square)](https://aisongchecker.me)
+[![Neural Engine](https://img.shields.io/badge/Neural-SONICS_SpecTTTra_ICLR_2025-6366F1?style=flat-square)](https://aisongchecker.me/compare/sonics-spectttra-vs-pure-dsp-detectors)
 [![Benchmark](https://img.shields.io/badge/2026_Benchmark-8%2F8_PASS-22C58B?style=flat-square)](https://aisongchecker.me/benchmark/2026-ai-music-detector-benchmark)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C58B?style=flat-square)](./LICENSE)
 
-**Zero-dependency CLI, reproducible DSP benchmark suite, and FastAPI neural microservice template** for inspecting AI-generated songs (Suno, Udio, ElevenLabs, Riffusion, Mureka, AI vocals) with **exact 0-point parity** against the browser-local engine at **[aisongchecker.me](https://aisongchecker.me)**.
+**Zero-dependency CLI, reproducible DSP benchmark suite, and production serverless Modal SONICS SpecTTTra neural microservice** for inspecting AI-generated songs (Suno, Udio, ElevenLabs, Riffusion, Mureka, AI vocals) with **exact 0-point DSP parity** against the 5-channel hybrid engine at **[aisongchecker.me](https://aisongchecker.me)**.
 
 > **Want the full visual mastering console?** Drop up to 5 MP3, WAV, FLAC, M4A, or OGG files (zero signup, private in-browser decoding) at **[aisongchecker.me](https://aisongchecker.me)** for a live 0–22 kHz FFT spectrogram, 5-track batch CSV export, client-side C2PA/ID3/RIFF binary inspector, shareable `/r/` proof links, and 1200×630 PNG forensic certificates.
 
@@ -59,18 +60,22 @@ Measured transparently via `node benchmark/run-benchmark.mjs` ([`benchmark/resul
 
 ---
 
-## Interactive Web Checkers & Forensics Guides
+## Interactive Web Checkers & Forensics Guides (14 Languages)
 
-- **[Free AI Song Checker Console](https://aisongchecker.me/)** — Live vinyl deck, 0–22 kHz FFT spectrogram, timeline heatmap & `/r/` proof links
-- **[Batch AI Music Detector](https://aisongchecker.me/batch-ai-music-detector)** — Screen up to 5 tracks at once locally + CSV export
-- **[C2PA Audio Checker](https://aisongchecker.me/c2pa-audio-checker)** — Browser-local ID3v2, RIFF INFO, FLAC Vorbis, MP4 & C2PA JUMBF inspector
-- **[Suno AI Detector](https://aisongchecker.me/suno-ai-detector)** · **[Udio AI Detector](https://aisongchecker.me/udio-ai-detector)** · **[AI Vocal Detector](https://aisongchecker.me/ai-vocal-detector)** · **[Spotify AI Song Checker](https://aisongchecker.me/spotify-ai-song-checker)**
+- **[Free AI Song Checker Console](https://aisongchecker.me/)** — Live vinyl deck, SONICS SpecTTTra neural + 22 kHz FFT 5-channel fusion, timeline heatmap & `/r/` proof links
+- **[Fake FLAC & True Bitrate Checker](https://aisongchecker.me/fake-flac-checker)** — Detect upscaled 128k/320k MP3s disguised as lossless FLAC/WAV via 2048-pt Hann FFT cutoff scan
+- **[Audio Metadata & C2PA Viewer](https://aisongchecker.me/audio-metadata-viewer)** · **[C2PA Audio Checker](https://aisongchecker.me/c2pa-audio-checker)** — Browser-local ID3v2, RIFF INFO, FLAC Vorbis, MP4 & C2PA JUMBF inspector
+- **[Batch AI Music Detector](https://aisongchecker.me/batch-ai-music-detector)** — Screen up to 5 tracks free (50 tracks on [Curator Pro](https://aisongchecker.me/pricing)) locally + CSV export
+- **[Suno AI Detector](https://aisongchecker.me/suno-ai-detector)** · **[Udio](https://aisongchecker.me/udio-ai-detector)** · **[Mureka](https://aisongchecker.me/mureka-ai-music-detector)** · **[Riffusion](https://aisongchecker.me/riffusion-ai-music-detector)** · **[Spotify](https://aisongchecker.me/spotify-ai-song-checker)** · **[YouTube](https://aisongchecker.me/youtube-ai-music-detector)** · **[SoundCloud](https://aisongchecker.me/soundcloud-ai-music-detector)** · **[Apple Music](https://aisongchecker.me/apple-music-ai-detector)**
 - **[2026 Reproducible Audio Forensics Benchmark](https://aisongchecker.me/benchmark/2026-ai-music-detector-benchmark)**
-- **[Why Human Songs Get Flagged as AI](https://aisongchecker.me/guides/why-human-songs-get-flagged-as-ai)** · **[ACRCloud vs. SubmitHub vs. aisongchecker.me](https://aisongchecker.me/compare/acrcloud-vs-submithub-vs-aisongchecker)**
+- **[SONICS SpecTTTra vs. Pure DSP](https://aisongchecker.me/compare/sonics-spectttra-vs-pure-dsp-detectors)** · **[Hive vs. aisongchecker.me](https://aisongchecker.me/compare/hive-ai-music-detector-vs-aisongchecker)** · **[How to Spot Fake FLAC](https://aisongchecker.me/guides/how-to-spot-fake-flac-upscaled-mp3)**
 
-## Upgrading to Neural Ensembles (SONICS SpecTTTra + Fakeprint ONNX)
+## Serverless Neural Ensemble (`ml-service/modal_sonics.py`)
 
-See [`ml-service/server.py`](./ml-service/server.py) for a FastAPI microservice template pairing **Spectral Fakeprint ONNX (`lofcz/ai-music-detector`)** with **SONICS SpecTTTra (`awsaf49/sonics`)**.
+Production deployment script powering **[aisongchecker.me](https://aisongchecker.me)**'s live neural channel:
+- Runs MIT-licensed **`awsaf49/sonics-spectttra-gamma-5s`** (ICLR 2025 SONICS) on **Modal Serverless CPU** (`$0/mo` idle, ~500 ms warm latency, weights baked into container image).
+- Evaluates up to 3 overlapping 5-second windows at 16 kHz and returns calibrated neural AI probabilities fused with our DSP v1.1 engine (`80%` neural on lossy MP3/AAC, `65%` neural on lossless WAV/FLAC).
+- See [`ml-service/modal_sonics.py`](./ml-service/modal_sonics.py) for one-command Modal deployment, or [`ml-service/server.py`](./ml-service/server.py) for a self-hosted FastAPI microservice.
 
 ## License
 
