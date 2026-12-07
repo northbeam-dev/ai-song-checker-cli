@@ -1,13 +1,33 @@
 # AI Song Checker CLI & Audio Forensics Toolkit (v1.2)
 
-[![Live Console](https://img.shields.io/badge/Live_Console-aisongchecker.me-FF4D2A?style=flat-square)](https://aisongchecker.me)
-[![Neural Engine](https://img.shields.io/badge/Neural-SONICS_SpecTTTra_ICLR_2025-6366F1?style=flat-square)](https://aisongchecker.me/compare/sonics-spectttra-vs-pure-dsp-detectors)
-[![Benchmark](https://img.shields.io/badge/2026_Benchmark-8%2F8_PASS-22C58B?style=flat-square)](https://aisongchecker.me/benchmark/2026-ai-music-detector-benchmark)
+[![Live Web Console](https://img.shields.io/badge/Live_Console-aisongchecker.me-FF4D2A?style=flat-square)](https://aisongchecker.me/?utm_source=github&utm_medium=readme_badge)
+[![Neural Engine](https://img.shields.io/badge/Neural-SONICS_SpecTTTra_ICLR_2025-6366F1?style=flat-square)](https://aisongchecker.me/compare/sonics-spectttra-vs-pure-dsp-detectors?utm_source=github&utm_medium=readme_badge)
+[![2026 Benchmark](https://img.shields.io/badge/2026_Benchmark-8%2F8_PASS-22C58B?style=flat-square)](https://aisongchecker.me/benchmark/2026-ai-music-detector-benchmark?utm_source=github&utm_medium=readme_badge)
+[![Zero Dependencies](https://img.shields.io/badge/CLI-Zero_Dependencies-0f172a?style=flat-square)](./check-song.mjs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C58B?style=flat-square)](./LICENSE)
 
-**Zero-dependency CLI, reproducible DSP benchmark suite, and production serverless Modal SONICS SpecTTTra neural microservice** for inspecting AI-generated songs (Suno, Udio, ElevenLabs, Riffusion, Mureka, AI vocals) with **exact 0-point DSP parity** against the 5-channel hybrid engine at **[aisongchecker.me](https://aisongchecker.me)**.
+**Inspect Suno, Udio, ElevenLabs, Riffusion, and AI vocal tracks with transparent 22 kHz FFT forensics & binary C2PA/ID3/DAW metadata parsing — zero-point DSP parity with [aisongchecker.me](https://aisongchecker.me/?utm_source=github&utm_medium=intro).**
 
-> **Want the full visual mastering console?** Drop up to 5 MP3, WAV, FLAC, M4A, or OGG files (zero signup, private in-browser decoding) at **[aisongchecker.me](https://aisongchecker.me)** for a live 0–22 kHz FFT spectrogram, 5-track batch CSV export, client-side C2PA/ID3/RIFF binary inspector, shareable `/r/` proof links, and 1200×630 PNG forensic certificates.
+```bash
+# Run the 8-case calibration benchmark or inspect any local WAV file
+node benchmark/run-benchmark.mjs
+node check-song.mjs ./track.wav --json
+```
+
+### Local DSP CLI vs. Live Web Mastering Console ([aisongchecker.me](https://aisongchecker.me/?utm_source=github&utm_medium=compare))
+
+| Feature | Open-Source CLI (`check-song.mjs`) | [Web Console Free](https://aisongchecker.me/?utm_source=github&utm_medium=compare) (2/day, No Signup) | [Quick/Creator Packs ($4.99–$6.99) & Pro](https://aisongchecker.me/pricing?utm_source=github&utm_medium=compare) |
+|---|---|---|---|
+| 22 kHz FFT vocoder comb & dynamic-range (PLR/LRA) DSP | ✅ WAV local | ✅ MP3/WAV/FLAC/M4A/OGG (in-browser) | ✅ Full precision |
+| Binary C2PA / ID3 / RIFF / DAW provenance parser | ✅ Local | ✅ Instant UI tree | ✅ Included |
+| **SONICS SpecTTTra neural spectrogram fusion** | Self-host Modal script | ✅ Live hybrid verdict | ✅ Priority queue (no 35s wait) |
+| Direct **Suno & Udio share URL** + **8s Browser Tab Capture** | — | ✅ Built-in | ✅ Batch up to 50 + CSV |
+| Clickable per-second AI heatmap + Vocal/Instrumental split | — | — | ✅ Unlocked + `/r/` PDF proof |
+
+> **Honest Accuracy & False-Positive Boundary:** No acoustic AI music detector is 100% infallible. Heavy 128 kbps MP3/AAC transcoding, aggressive brickwall mastering, or purely synthetic synthwave/electronic tracks can overlap with neural vocoder traits. Always combine spectral evidence with C2PA/DAW provenance instead of relying on a single blind score.
+
+> **Prefer zero setup in your browser (private local audio decoding, no login)?**
+> 👉 **[Drop a Track or Paste a Suno/Udio Link on aisongchecker.me →](https://aisongchecker.me/?utm_source=github&utm_medium=hero_cta)**
 
 ---
 
