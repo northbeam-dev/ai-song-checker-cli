@@ -29,7 +29,7 @@ Engine `v1.1` eliminates the most common false-positive traps in acoustic AI mus
 Requires **Node.js 18+** or **Bun**. No `npm install` needed:
 
 ```bash
-git clone https://github.com/Alpha777778/ai-song-checker-cli.git
+git clone https://github.com/northbeam-dev/ai-song-checker-cli.git
 cd ai-song-checker-cli
 
 # Run the reproducible 8-fixture 2026 DSP calibration benchmark
