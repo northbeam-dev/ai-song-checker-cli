@@ -21,14 +21,14 @@ node check-song.mjs ./track.wav --json
 | 22 kHz FFT vocoder comb & dynamic-range (PLR/LRA) DSP | ✅ WAV local | ✅ MP3/WAV/FLAC/M4A/OGG (in-browser) | ✅ Full precision |
 | Binary C2PA / ID3 / RIFF / DAW provenance parser | ✅ Local | ✅ Instant UI tree | ✅ Included |
 | **SONICS SpecTTTra neural spectrogram fusion** | Self-host Modal script | ✅ Live hybrid verdict | ✅ Priority queue (no 35s wait) |
-| Direct **Suno & Udio share URL** + **8s Browser Tab Capture** | — | ✅ Built-in | ✅ Batch up to 50 + CSV |
+| Direct **Suno & Udio share URL** + **8s Browser Tab Audio Capture** (zero MP3 downloader needed, [YouTube guide](https://aisongchecker.me/youtube-ai-music-detector)) | — | ✅ Built-in | ✅ Batch up to 50 + CSV |
 | Clickable per-second AI heatmap + Vocal/Instrumental split | — | — | ✅ Unlocked + `/r/` PDF proof |
 | **EU AI Act Art. 50** (2026-08-02) audio + C2PA screening *(due diligence only)* | — | ✅ [Free Screening](https://aisongchecker.me/eu-ai-act-music-compliance-checker?utm_source=github&utm_medium=compare) | ✅ Batch CSV + PDF record |
 
 > **Honest Accuracy & False-Positive Boundary:** No acoustic AI music detector is 100% infallible. Heavy 128 kbps MP3/AAC transcoding, aggressive brickwall mastering, or purely synthetic synthwave/electronic tracks can overlap with neural vocoder traits. Always combine spectral evidence with C2PA/DAW provenance instead of relying on a single blind score.
 
 > **Prefer zero setup in your browser (private local audio decoding, no login)?**
-> 👉 **[Launch Live 22 kHz FFT Console →](https://aisongchecker.me/?autorun=1&utm_source=github&utm_medium=hero_cta)** · **[EU AI Act Art. 50 Music Compliance Checker →](https://aisongchecker.me/eu-ai-act-music-compliance-checker?utm_source=github&utm_medium=hero_cta)** · **[Packs ($4.99 / $6.99) & Pro ($12/mo · $99/yr) →](https://aisongchecker.me/pricing?utm_source=github&utm_medium=hero_cta)**
+> 👉 **[Launch Live 22 kHz FFT Console →](https://aisongchecker.me/?autorun=1&utm_source=github&utm_medium=hero_cta)** · **[8s Browser Tab Capture (YouTube/Suno) →](https://aisongchecker.me/youtube-ai-music-detector?utm_source=github&utm_medium=hero_cta)** · **[One-Time Packs ($4.99 / $6.99, Never Expire) & Pro ($12/mo) →](https://aisongchecker.me/pricing?utm_source=github&utm_medium=hero_cta)** · **[v2.0 Changelog →](https://aisongchecker.me/changelog)**
 
 ---
 
